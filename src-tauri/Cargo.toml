@@ -29,7 +29,7 @@ dunce = "1"
 notify = "8"
 tauri-plugin-dialog = "2"
 http = "1"
-qrcode = { version = "0.14", default-features = false, features = ["svg"] }
+qrcode = { version = "0.15", default-features = false, features = ["svg"] }
 tauri-plugin-opener = "2"
 tokio = { version = "1", features = ["macros", "sync", "time"] }
 sha2 = "0.11"
@@ -45,7 +45,7 @@ ring = "0.17.14"
 
 [target.'cfg(windows)'.dependencies]
 tauri-winrt-notification = "0.8"
-windows-sys = { version = "0.61", features = ["Win32_Foundation", "Win32_Security_Credentials", "Win32_Storage_FileSystem", "Win32_System_Registry", "Win32_System_SystemInformation"] }
+windows-sys = { version = "0.101", features = ["Win32_Foundation", "Win32_Security_Credentials", "Win32_Storage_FileSystem", "Win32_System_Registry", "Win32_System_SystemInformation"] }
 
 [target.'cfg(target_os = "linux")'.dependencies]
 notify-rust = "4"
